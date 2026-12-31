@@ -1,0 +1,32 @@
+Hotel Sabarmati Residency - IP Worksheet
+Source: Laptop connected to mobile hotspot, ipconfig /all Wi-Fi excerpt
+
+Wireless LAN adapter Wi-Fi:
+Description: Intel(R) Wi-Fi 6 AX201 160MHz
+Physical Address: [REDACTED]
+DHCP Enabled: Yes
+Autoconfiguration Enabled: Yes
+IPv6 addresses: [REDACTED]
+IPv4 Address: 172.21.20.11 (Preferred)
+Subnet Mask: 255.255.255.0
+Lease Obtained: Thursday, December 31, 2026 12:11:08 PM
+Lease Expires: Thursday, December 31, 2026 1:11:06 PM
+Default Gateway: 172.21.20.164 (IPv6 gateway redacted)
+DHCP Server: 172.21.20.164
+DHCPv6 identifiers: [REDACTED]
+DNS Servers: 172.21.20.164 (IPv6 DNS redacted)
+NetBIOS over Tcpip: Enabled
+
+Subnet calculations:
+1. Mask in binary: 11111111.11111111.11111111.00000000
+2. Count of mask one bits = 24; prefix = /24.
+3. Host bits = 32 - 24 = 8.
+4. Network address = IP AND mask = 172.21.20.0.
+5. Wildcard mask = 0.0.0.255.
+6. Broadcast = network OR wildcard = 172.21.20.255.
+7. Total addresses = 2^8 = 256.
+8. Usable hosts = 256 - 2 = 254.
+9. First usable = network + 1 = 172.21.20.1.
+10. Last usable = broadcast - 1 = 172.21.20.254.
+
+Privacy note: Transcribed Wi-Fi excerpt from screenshot, not full ipconfig output. MAC, IPv6 and DHCPv6 identifiers redacted for public submission.

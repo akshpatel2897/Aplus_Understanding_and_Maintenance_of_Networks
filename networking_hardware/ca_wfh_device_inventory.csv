@@ -1,0 +1,6 @@
+"device_name","role","wired_or_wifi","room","default_gateway"
+"GTPL Connection Equipment","Modem/ONT","Wired","Living Room",""
+"TP-Link Router","Router","Wired","Living Room","192.168.1.1"
+"TP-Link Router","Access Point","Wi-Fi","Living Room",""
+"Dell Precision 3560","Laptop","Wi-Fi","Bedroom",""
+"Samsung Galaxy Z Fold 5","Smartphone","Wi-Fi","Bedroom",""

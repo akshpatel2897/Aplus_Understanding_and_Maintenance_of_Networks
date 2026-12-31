@@ -1,0 +1,12 @@
+led_or_port,idle_state,busy_state
+Power LED,Sample: On,Sample: On
+Internet LED,Sample: On,Sample: Blinking
+Wi-Fi LED,Sample: Occasional blinking,Sample: Frequent blinking
+LAN LED,Sample: Off,Sample: Off
+WPS LED,Sample: Off,Sample: Off
+LAN 1 Port,Sample: Disconnected,Sample: Disconnected
+LAN 2 Port,Sample: Disconnected,Sample: Disconnected
+LAN 3 Port,Sample: Disconnected,Sample: Disconnected
+LAN 4 Port,Sample: Disconnected,Sample: Disconnected
+WAN Port,Sample: Connected,Sample: Connected
+Power Port,Sample: Connected,Sample: Connected

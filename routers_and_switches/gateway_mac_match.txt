@@ -1,0 +1,14 @@
+Patel Kirana Mart - Head Office
+Gateway MAC Verification Report
+
+Router Brand: TP-Link
+Default Gateway: 192.168.1.1
+ARP MAC Prefix: B8-DD-71
+Remaining MAC: Redacted for privacy
+ARP Entry Type: Dynamic
+
+Router Label: AI-generated reference image (router_label.jpg); actual label unavailable
+Physical Verification: Not performed
+MAC Match Status: Unverified
+
+No router settings were modified.

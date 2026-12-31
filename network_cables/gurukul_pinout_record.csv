@@ -1,0 +1,9 @@
+pin,end_a_wire_colour,end_b_wire_colour,wiring_standard,data_status
+1,White/Orange,White/Orange,T568B,Sample; not observed
+2,Orange,Orange,T568B,Sample; not observed
+3,White/Green,White/Green,T568B,Sample; not observed
+4,Blue,Blue,T568B,Sample; not observed
+5,White/Blue,White/Blue,T568B,Sample; not observed
+6,Green,Green,T568B,Sample; not observed
+7,White/Brown,White/Brown,T568B,Sample; not observed
+8,Brown,Brown,T568B,Sample; not observed

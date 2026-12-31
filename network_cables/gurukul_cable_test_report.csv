@@ -1,0 +1,7 @@
+check,result,observation
+Jacket damage,PASS (sample),Example: no visible cuts
+Plug clip intact,PASS (sample),Example: both clips intact
+Wires reaching plug end,PASS (sample),Example: all eight wires reach plug end
+Measured vs printed length,PASS (sample),Example measured 2 m; assumed printed 2 m; not actually measured
+Pinout equal on both ends,PASS (sample),Example: T568B at both ends
+Overall verdict,PASS (sample),Illustrative visual inspection only; actual cable not tested

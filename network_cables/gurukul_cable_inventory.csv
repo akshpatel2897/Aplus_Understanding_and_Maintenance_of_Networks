@@ -1,0 +1,3 @@
+cable_type,category_or_marking,shielded,connector,joins_what_to_what,tool_to_re_terminate
+Ethernet patch cable (sample),CAT6 U/UTP,No,RJ45 (8P8C),Spare cable; not connected,RJ45 crimping tool
+FTTH fibre lead (sample),Single-mode OS2 (assumed),Not applicable,SC/APC (assumed),ISP fibre to ONT/router (example),Fibre cleaver and fusion splicer; trained technician only

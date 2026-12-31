@@ -1,0 +1,46 @@
+Shreeji Pharmacy - Network Fault Log
+
+Mobile Data: OFF
+
+Command: ping -4 -n 4 172.21.20.164
+
+Pinging 172.21.20.164 with 32 bytes of data:
+Reply from 172.21.20.164: bytes=32 time=3ms TTL=64
+Reply from 172.21.20.164: bytes=32 time=4ms TTL=64
+Reply from 172.21.20.164: bytes=32 time=3ms TTL=64
+Reply from 172.21.20.164: bytes=32 time=5ms TTL=64
+
+Ping statistics for 172.21.20.164:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 3ms, Maximum = 5ms, Average = 3ms
+
+Command: ping -4 -n 4 example.com
+Ping request could not find host example.com. Please check the name and try again.
+
+Command: nslookup example.com
+Non-authoritative answer:
+System.Management.Automation.RemoteException
+Server:  UnKnown
+Address:  172.21.20.164
+
+Name:    example.com
+Addresses:  2606:4700:90d5:72db:f243:47e:ef6b:ff98
+	  172.66.147.243
+	  104.20.23.154
+
+
+Mobile Data: ON - Recovery Test
+
+Command: ping -4 -n 4 example.com
+
+Pinging example.com [104.20.23.154] with 32 bytes of data:
+Reply from 104.20.23.154: bytes=32 time=80ms TTL=57
+Reply from 104.20.23.154: bytes=32 time=111ms TTL=57
+Reply from 104.20.23.154: bytes=32 time=91ms TTL=57
+Reply from 104.20.23.154: bytes=32 time=83ms TTL=57
+
+Ping statistics for 104.20.23.154:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 80ms, Maximum = 111ms, Average = 91ms

@@ -1,0 +1,18 @@
+Hotel Sabarmati Residency - Front Desk
+Router Default Setup Card
+
+Connection: Home Wi-Fi
+IPv4 Address: 192.168.1.17
+Subnet Mask: 255.255.255.0
+
+Selected ipconfig /all output:
+Default Gateway: 192.168.1.1 (IPv4; IPv6 omitted for privacy)
+DHCP Enabled: Yes
+DHCP Server: 192.168.1.1
+Lease Obtained: Thursday, December 31, 2026 11:40:02 AM
+Lease Expires: Friday, January 1, 2027 11:40:00 AM
+
+Router Login URL: http://192.168.1.1
+Login page screenshot: router_login_page.png (provided)
+Router model shown on login page: ZTE F670L
+MAC addresses and DHCPv6 identifiers omitted for privacy.

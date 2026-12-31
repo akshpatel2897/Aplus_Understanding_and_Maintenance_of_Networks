@@ -1,0 +1,25 @@
+Patel Kirana Mart - Head Office
+LAN Members Report
+
+Device 1: Dell Precision 3560
+Connection: Wi-Fi
+IPv4 Address: 192.168.1.10
+Subnet Mask: 255.255.255.0
+Network Prefix: /24
+Default Gateway: 192.168.1.1
+
+Device 2: Samsung Galaxy Z Fold 5
+Connection: Wi-Fi
+IPv4 Address: 192.168.1.9
+Subnet Mask: 255.255.255.0
+Network Prefix: /24
+Default Gateway: 192.168.1.1
+
+Network Address: 192.168.1.0/24
+
+Conclusion:
+Both devices have the same subnet and
+displayed default gateway.
+
+Mobile gateway and prefix were observed
+in the unsaved IP settings preview.
